@@ -1,3 +1,24 @@
+export const NoraTheme = {
+  colors: {
+    roxoProfundo: '#4A1C40',
+    roxoMedio: '#6D2E5B',
+    rosaClaroFundo: '#F9ECF0',
+    rosaCard: '#FFFFFF',
+    douradoRose: '#C89D7C',
+    douradoBorda: '#E5C6B0',
+    textoEscuro: '#2D1426',
+    textoSuave: '#6E4F63',
+    alertaSucesso: '#2E7D32',
+  },
+  fonts: {
+    cursiva: 'GreatVibes_400Regular',
+    titulo: 'PlusJakartaSans_700Bold',
+    corpo: 'PlusJakartaSans_400Regular',
+  },
+  layout: {
+    maxWidthMobile: 412, // Trava a largura de smartphone na versão Web
+  },
+};
 ---
 id: environment-setup
 title: Get Started with React Native
