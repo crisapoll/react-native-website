@@ -1,3 +1,6 @@
+npx create-expo-app@latest nora-app --template blank-typescript
+cd nora-app
+npx expo install expo-linear-gradient expo-font @expo-google-fonts/great-vibes @expo-google-fonts/plus-jakarta-sans expo-crypto expo-av react-native-safe-area-context
 ---
 id: environment-setup
 title: Get Started with React Native
